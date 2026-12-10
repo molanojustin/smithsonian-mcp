@@ -80,7 +80,7 @@ All of these start the same `smithsonian-mcp` command and take the API key from 
 
 #### npm/npx
 
-The npm package is a small Node.js wrapper that uses uv to install the Python dependencies on first start. It requires Node.js 16 or newer and uv:
+The npm package is a small Node.js wrapper that uses uv to install the Python dependencies on first start. It requires Node.js 22.13 or newer and uv:
 
 ```json
 {
@@ -700,7 +700,7 @@ Open the clone with `code .`. After `uv sync --group dev`, `.vscode/tasks.json` 
 
 ### For npm/npx installation:
 
-- Node.js 16.0 or higher
+- Node.js 22.13 or higher
 - uv (the wrapper uses it to install the Python dependencies)
 - API key from [api.data.gov](https://api.data.gov/signup/) (free)
 - Internet connection for API access
