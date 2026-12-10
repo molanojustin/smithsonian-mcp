@@ -18,6 +18,7 @@ All notable changes to this project are documented in this file. The format is b
 
 ### Changed
 
+- The npm wrapper requires Node.js 22.13 or newer (previously 16), because cross-spawn 8 does.
 - The `search_objects` description and the server instructions say that `query` matches anywhere in a record, including text that only mentions a person, and to use `maker` for works by a person.
 
 ## [2.0.0] - 2026-10-02

@@ -11,7 +11,7 @@
  * written to stderr.
  */
 
-const { spawn } = require('cross-spawn');
+const { spawn, spawnSync } = require('cross-spawn');
 const os = require('os');
 const path = require('path');
 const fs = require('fs');
@@ -81,7 +81,7 @@ class SmithsonianMCPServer {
    * Check if uv is installed
    */
   checkUv() {
-    const result = spawn.sync('uv', ['--version'], { stdio: 'pipe' });
+    const result = spawnSync('uv', ['--version'], { stdio: 'pipe' });
 
     if (!result.error && result.status === 0) {
       log(`Found ${result.stdout.toString().trim()}`);
